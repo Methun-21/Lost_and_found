@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,60:3B1F7A,100:8B5CF6&height=190&section=header&text=Lost%20%26%20Found%20System&fontSize=42&fontColor=E6EDF7&fontAlignY=38&desc=React%20%C2%B7%20TypeScript%20%C2%B7%20Flask%20%C2%B7%20MySQL%20%C2%B7%20Image%20Matching&descSize=16&descAlignY=58&animation=fadeIn" width="100%" alt="Lost & Found System"/>
+
+</div>
+
 # Lost & Found Management System
 
 A full-stack web application that helps users report, search, filter, and recover lost or found items — combining a **React + TypeScript** frontend with a **Flask + MySQL** backend and AI-assisted image similarity matching.
